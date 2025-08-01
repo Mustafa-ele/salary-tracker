@@ -1,0 +1,61 @@
+{
+    "salary": 15499,
+    "expenses": [
+        {
+            "name": "Electric Bill",
+            "amount": 2930,
+            "paid": true,
+            "date": "2025-07-30"
+        },
+        {
+            "name": "Abbas Chomela",
+            "amount": 5000,
+            "paid": true,
+            "date": "2025-07-29"
+        },
+        {
+            "name": "Aziz Bhai",
+            "amount": 2700,
+            "paid": true,
+            "date": "2025-07-29"
+        },
+        {
+            "name": "Limbdi",
+            "amount": 4500,
+            "paid": true,
+            "date": "2025-07-29"
+        },
+        {
+            "name": "Maintenance ",
+            "amount": 971,
+            "paid": true,
+            "date": "2025-07-29"
+        }
+    ],
+    "expense_master": [
+        {
+            "name": "Rent",
+            "amount": 9000
+        },
+        {
+            "name": "Electric Bill",
+            "amount": 2930
+        },
+        {
+            "name": "Abbas Chomela",
+            "amount": 5000
+        },
+        {
+            "name": "Aziz Bhai",
+            "amount": 2700
+        },
+        {
+            "name": "Limbdi",
+            "amount": 4500
+        },
+        {
+            "name": "Maintenance ",
+            "amount": 971
+        }
+    ]
+}
